@@ -53,7 +53,7 @@ const listar = async (req: Request, res: Response): Promise<void> => {
     const produtosAdaptados= produtos.map(p => ({
       ...p,
       imagem: `data:image/jpeg;base64,${
-          p.imagem? p.imagem.toString('base64'): null}`,
+          p.imagem? p.imagem.toString("base64"): null}`,
     }));
 
     res.status(200).json(produtosAdaptados);
@@ -70,7 +70,7 @@ const listarDados = async (req: Request, res: Response): Promise<void> => {
     const produtosAdaptados= produtos.map(p => ({
       ...p,
       imagem: `data:image/jpeg;base64,${
-          p.imagem? p.imagem.toString('base64'): null}`,
+          p.imagem? p.imagem.toString("base64"): null}`,
     }));
     res.status(200).json(produtosAdaptados);
   } catch (e) {
